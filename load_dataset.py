@@ -44,8 +44,6 @@ def load_and_process_dataset():
     print(f"Saved files:")
     print(f"  - X_train.csv, X_test.csv")
     print(f"  - y_train.csv, y_test.csv")
-    
-    return X_train, X_test, y_train, y_test
 
 if __name__ == "__main__":
-    X_train, X_test, y_train, y_test = load_and_process_dataset()
+   load_and_process_dataset()

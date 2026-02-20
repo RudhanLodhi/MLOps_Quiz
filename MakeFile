@@ -1,0 +1,15 @@
+.PHONY: all clean process install
+
+
+all: install process
+
+install:
+	pip install -r requirements.txt
+
+
+process:
+	python load_dataset.py
+
+
+clean:
+	rm -rf data/processed
