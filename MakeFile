@@ -1,7 +1,7 @@
-.PHONY: all clean process install
+.PHONY: all clean process install train
 
 
-all: install process
+all: install process train
 
 install:
 	pip install -r requirements.txt
@@ -11,5 +11,10 @@ process:
 	python load_dataset.py
 
 
+train:
+	python train.py
+
+
 clean:
 	rm -rf data/processed
+	rm -rf models/
