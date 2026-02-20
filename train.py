@@ -71,7 +71,7 @@ def train_model():
     metadata_path = os.path.join(models_dir, 'model_metadata.pkl')
     with open(metadata_path, 'wb') as f:
         pickle.dump(metadata, f)
-    
+    print(f"THIS IS THE CHANGE")
     print(f"✓ Model saved successfully!")
     print(f"✓ Model metadata saved to {metadata_path}")
     
